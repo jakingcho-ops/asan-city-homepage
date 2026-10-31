@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b78">
+  <meta name="description" content="자연과 문화, 사람이 어우러지는 아산시의 소식과 생활정보를 만나보세요.">
+  <title>아산시청 | 시민이 행복한 아산</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>시민이 행복한 아산</span>
+      <div class="utility-links"><a href="#news">아산소식</a><a href="#services">분야별정보</a><a href="#visit">아산관광</a><button class="font-control" aria-label="글자 크게">가+</button></div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="아산시청 홈"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">아산시<span>ASAN CITY</span></span></a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#services">민원·행정</a><a href="#news">아산소식</a><a href="#services">분야별정보</a><a href="#visit">아산소개</a><a href="#visit">아산관광</a>
+      </nav>
+      <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="아산시 소개">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow"><span></span> 자연과 문화, 사람이 어우러지는 도시</p>
+        <h1>시민이 행복한<br><strong>아산</strong>을 만듭니다</h1>
+        <p class="hero-copy">더 가까이 듣고, 더 따뜻하게 살피며<br>시민과 함께 내일을 열어갑니다.</p>
+        <a class="hero-button" href="#visit">아산의 매력 만나보기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-pagination"><span class="current">01</span><span class="pagination-line"></span><span>03</span><button aria-label="다음 배너">→</button></div>
+      <div class="hero-caption">아산의 아름다운 풍경</div>
+    </section>
+
+    <section class="search-section" aria-label="통합검색">
+      <div class="container search-inner"><div class="search-title"><span class="search-icon" aria-hidden="true">⌕</span><div><strong>무엇을 찾으세요?</strong><span>아산시 통합검색</span></div></div><form class="search-form" role="search"><label class="sr-only" for="site-search">검색어 입력</label><input id="site-search" type="search" placeholder="궁금한 정보를 검색해 보세요"><button type="submit" aria-label="검색">검색 <span aria-hidden="true">→</span></button></form><div class="popular-search"><span>인기검색어</span><a href="#news"># 고향사랑기부제</a><a href="#services"># 민원안내</a><a href="#visit"># 외암민속마을</a></div></div>
+    </section>
+
+    <section class="quick-section" id="services"><div class="container"><div class="section-heading"><div><span class="eyebrow">QUICK SERVICE</span><h2>자주 찾는 서비스</h2></div><a class="more-link" href="#services">전체보기 <span>＋</span></a></div><div class="quick-grid">
+      <a class="quick-card" href="#services"><span class="quick-icon blue">▤</span><span>민원안내</span><small>필요한 민원 정보를 한눈에</small><b>→</b></a>
+      <a class="quick-card" href="#services"><span class="quick-icon green">⌂</span><span>주민등록·전입</span><small>이사와 생활에 필요한 안내</small><b>→</b></a>
+      <a class="quick-card" href="#services"><span class="quick-icon orange">₩</span><span>지방세 안내</span><small>세금 납부와 조회 서비스</small><b>→</b></a>
+      <a class="quick-card" href="#services"><span class="quick-icon violet">▣</span><span>일자리 정보</span><small>아산의 일자리와 채용 소식</small><b>→</b></a>
+      <a class="quick-card" href="#services"><span class="quick-icon pink">♡</span><span>복지 서비스</span><small>시민을 위한 복지 정보</small><b>→</b></a>
+      <a class="quick-card" href="#services"><span class="quick-icon teal">♧</span><span>대형폐기물 신고</span><small>배출 방법과 온라인 신청</small><b>→</b></a>
+    </div></div></section>
+
+    <section class="news-section" id="news"><div class="container news-layout"><div class="news-main"><div class="section-heading"><div><span class="eyebrow">ASAN NEWS</span><h2>아산의 새로운 소식</h2></div><a class="more-link" href="#news">소식 더보기 <span>＋</span></a></div><div class="news-tabs" role="tablist" aria-label="소식 분류"><button class="news-tab active" role="tab" aria-selected="true" data-category="all">전체</button><button class="news-tab" role="tab" aria-selected="false" data-category="notice">공지사항</button><button class="news-tab" role="tab" aria-selected="false" data-category="press">보도자료</button><button class="news-tab" role="tab" aria-selected="false" data-category="event">행사·모집</button></div><div class="news-list" aria-live="polite"></div></div>
+      <aside class="mayor-card"><div class="mayor-top"><span class="eyebrow">ASAN CITY</span><p>시민의 목소리에<br>귀 기울이겠습니다</p><strong>아산시장</strong><span class="mayor-sign">아산시</span></div><div class="mayor-links"><a href="#services">시장에게 바란다 <span>↗</span></a><a href="#services">열린시장실 <span>↗</span></a></div></aside>
+    </div></section>
+
+    <section class="visit-section" id="visit"><div class="container visit-content"><span class="eyebrow">DISCOVER ASAN</span><h2>아산에서 만나는<br><strong>특별한 하루</strong></h2><p>온천의 여유와 자연의 아름다움,<br>오래된 이야기가 머무는 아산으로 초대합니다.</p><a href="#visit" class="visit-button">아산 관광 둘러보기 <span>→</span></a><div class="visit-tags"><span># 온양온천</span><span># 외암민속마을</span><span># 신정호</span></div></div><div class="visit-photo" role="img" aria-label="아산의 자연 풍경"></div></section>
+
+    <section class="banner-section"><div class="container banner-grid"><a class="banner-card banner-blue" href="#services"><span class="banner-icon">◷</span><span><small>시민의 편리한 생활</small><strong>아산시 민원콜센터</strong><em>1422-42</em></span><b>↗</b></a><a class="banner-card banner-light" href="#services"><span class="banner-icon">▤</span><span><small>시정의 모든 정보</small><strong>아산시 조직도</strong><em>부서별 업무와 연락처를 확인하세요</em></span><b>↗</b></a><a class="banner-card banner-yellow" href="#visit"><span class="banner-icon">♨</span><span><small>쉼과 힐링이 있는 곳</small><strong>아산 문화관광</strong><em>아산의 멋과 맛을 만나보세요</em></span><b>↗</b></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">아산시<span>ASAN CITY</span></span></a><div class="footer-links"><a href="#footer">개인정보처리방침</a><a href="#footer">저작권정책</a><a href="#footer">찾아오시는 길</a><a href="#footer">누리집 이용안내</a></div></div><div class="footer-bottom" id="footer"><p>(31512) 충청남도 아산시 시민로 456 (온천동) &nbsp; 대표전화 <strong>1422-42</strong></p><p>본 누리집의 내용은 아산시의 공식 안내를 위한 디자인 시안입니다.</p><small>© ASAN CITY. All rights reserved.</small></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
